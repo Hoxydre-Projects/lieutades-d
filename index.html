@@ -11,71 +11,71 @@
 <script src="kit.js" defer></script>
 <link rel="stylesheet" href="biblio/bouton-vague.css">
 <style>
-.compo-8886a91a { position: relative; overflow: hidden; background: #F6C04D; color: #741B20; padding: 0; isolation: isolate; }
-.compo-8886a91a .affiche { width: min(100%,1720px); margin: auto; padding: clamp(20px,3vw,48px) 5% clamp(28px,4vw,64px); box-sizing: border-box; }
-.compo-8886a91a .entree, .compo-8886a91a .sortie { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
-.compo-8886a91a .entree { font-family: var(--corps); font-weight: 800; font-size: clamp(11px,1.05vw,17px); letter-spacing: .055em; text-transform: uppercase; color: #59191B; }
-.compo-8886a91a .entree p { margin: 0; color: inherit; line-height: 1.25; }
-.compo-8886a91a .entree span { height: 2px; background: currentColor; flex: 1; }
-.compo-8886a91a .entree p:last-child { text-align: right; }
-.compo-8886a91a .affiche h1 { margin: 0; padding: 0; max-width: none; position: relative; font-family: Impact,'Arial Black',Arial,sans-serif; font-weight: 1000; color: #741B20; line-height: .79; letter-spacing: -.075em; }
-.compo-8886a91a .premier { position: relative; display: flex; align-items: center; justify-content: space-between; height: clamp(190px,43vw,650px); margin-top: clamp(24px,3.3vw,57px); }
-.compo-8886a91a .lettre { display: block; font-size: min(43vw,690px); line-height: .78; position: relative; z-index: 1; transform: scaleY(1.17); transform-origin: center; font-stretch: condensed; }
-.compo-8886a91a .b { margin-left: -.045em; }
-.compo-8886a91a .m { margin-right: .027em; }
-.compo-8886a91a .poele { display: block; position: absolute; z-index: 2; width: 46%; aspect-ratio: 1; left: 47.6%; top: 50%; transform: translate(-50%,-50%) rotate(-9deg); isolation: isolate; pointer-events: none; }
-.compo-8886a91a .fonte { display: block; position: absolute; inset: 0; border-radius: 50%; overflow: hidden; background: #22231D; box-shadow: 0 0 0 clamp(3px,.55vw,9px) #26261E,0 0 0 clamp(5px,.8vw,13px) #686044,0 0 0 clamp(8px,1.1vw,18px) #20251D,0 1.7vw 1.3vw #531B1640; }
-.compo-8886a91a .fonte img { display: block; width: 100%; height: 100%; max-width: none; object-fit: cover; object-position: 50% 52%; transform: scale(1.16); filter: saturate(1.12) contrast(1.08); }
-.compo-8886a91a .lueur { position: absolute; inset: 0; border-radius: 50%; box-shadow: inset 0 0 0 .5vw #161C18B0,inset 0 0 3vw 1vw #130F09A6; pointer-events: none; }
-.compo-8886a91a .manche { position: absolute; width: 53%; height: 11%; background: #20251D; border-radius: 10% 50px 50px 10%; left: 81%; top: 16%; transform: rotate(-31deg); transform-origin: left center; box-shadow: 0 .5vw 0 #4D432C,0 1vw 1vw #531B1638; z-index: -1; }
-.compo-8886a91a .manche:after { content: ''; position: absolute; right: 6%; top: 27%; width: 13%; height: 46%; background: #F6C04D; border-radius: 50px; }
-.compo-8886a91a .chaleur { position: absolute; width: 34%; left: 27%; top: -10%; z-index: 3; color: #FFF4DC; transform: rotate(9deg); filter: drop-shadow(0 2px 3px #341A1066); }
-.compo-8886a91a .second { display: block; white-space: nowrap; position: relative; z-index: 3; font-size: min(19vw,315px); letter-spacing: -.065em; line-height: .86; transform: scaleX(.96); transform-origin: left; margin: -.07em 0 .13em -.035em; text-shadow: 0 -.025em #F6C04D; }
-.compo-8886a91a .second>span { display: inline-block; color: #192C22; transform: rotate(8deg); margin-left: .035em; }
-.compo-8886a91a .sortie { border-top: 2px solid #741B20; padding-top: clamp(17px,1.9vw,32px); position: relative; z-index: 4; }
-.compo-8886a91a .sortie a { font-family: var(--corps); font-weight: 800; color: #59191B; text-decoration: none; min-height: 48px; display: inline-flex; align-items: center; justify-content: center; }
-.compo-8886a91a .carte-feu { gap: clamp(12px,2vw,36px); font-size: clamp(19px,2.3vw,38px); letter-spacing: -.04em; }
-.compo-8886a91a .carte-feu svg { width: clamp(32px,4.5vw,75px); transition: transform .25s; }
-.compo-8886a91a .carte-feu:hover svg { transform: translateX(6px); }
-.compo-8886a91a .sortie .reserve-feu { background: #192C22; color: #FFF4DC; padding: 0 1.6em; font-size: clamp(15px,1.2vw,21px); min-height: clamp(52px,4.5vw,75px); border-radius: 3px; }
-.compo-8886a91a .reserve-feu:hover { background: #741B20; }
-.compo-8886a91a .sortie a:focus-visible { outline: 3px solid #192C22; outline-offset: 5px; }
-@media(max-width:51.99rem) { .compo-8886a91a .affiche { padding: 24px 5% 30px; }
-.compo-8886a91a .entree { gap: 9px; font-size: 10px; letter-spacing: .04em; }
-.compo-8886a91a .entree p:first-child { max-width: 88px; }
-.compo-8886a91a .entree p:last-child { max-width: 153px; }
-.compo-8886a91a .premier { height: clamp(248px,65vw,470px); margin-top: 22px; }
-.compo-8886a91a .lettre { font-size: 43vw; transform: scaleY(1.55); }
-.compo-8886a91a .poele { width: 54%; left: 47%; top: 48%; }
-.compo-8886a91a .manche { width: 53%; height: 12%; top: 13%; left: 78%; transform: rotate(-38deg); }
-.compo-8886a91a .chaleur { top: -20%; width: 44%; left: 26%; }
-.compo-8886a91a .second { font-size: 19vw; line-height: .93; transform: scale(.96,1.35); margin: .015em 0 .42em -.035em; }
-.compo-8886a91a .sortie { flex-direction: column; align-items: stretch; gap: 15px; padding-top: 12px; }
-.compo-8886a91a .sortie .carte-feu { justify-content: space-between; font-size: clamp(24px,6vw,35px); }
-.compo-8886a91a .carte-feu svg { width: 48px; }
-.compo-8886a91a .sortie .reserve-feu { min-height: 55px; } }
-@media(min-width:52rem) { .compo-8886a91a { min-height: calc(100svh - 120px); display: grid; align-items: center; }
-.compo-8886a91a .affiche { --format: min(90vw,1450px,max(420px,calc(145svh - 370px))); width: var(--format); padding: 16px 0 20px; container-type: inline-size; }
-.compo-8886a91a .entree { font-size: clamp(11px,1.45cqw,16px); }
-.compo-8886a91a .premier { height: 39cqw; margin-top: 7.5cqw; }
-.compo-8886a91a .lettre { font-size: 43cqw; }
-.compo-8886a91a .poele { width: 40%; left: 47.6%; }
-.compo-8886a91a .manche { width: 48%; top: 19%; transform: rotate(-25deg); }
-.compo-8886a91a .chaleur { top: -9%; }
-.compo-8886a91a .second { font-size: 20.4cqw; line-height: .87; margin: -.04em 0 .15em -.035em; }
-.compo-8886a91a .sortie { padding-top: clamp(12px,1.8cqw,24px); }
-.compo-8886a91a .sortie .reserve-feu { min-height: clamp(48px,5.8cqw,64px); font-size: clamp(15px,1.7cqw,19px); }
-.compo-8886a91a .carte-feu { font-size: clamp(20px,3cqw,36px); }
-.compo-8886a91a .carte-feu svg { width: clamp(32px,5cqw,64px); } }
-@media(prefers-reduced-motion:no-preference) { .compo-8886a91a .poele { animation: compo-8886a91a-saisir .92s cubic-bezier(.2,.75,.25,1) both; }
-.compo-8886a91a .chaleur { animation: compo-8886a91a-vapeur 3.5s ease-in-out infinite; }
-.compo-8886a91a .fonte img { animation: compo-8886a91a-cuisson 8s ease-in-out infinite alternate; }
-@keyframes compo-8886a91a-saisir { 0% { transform: translate(-55%,-67%) rotate(-28deg); } 62% { transform: translate(-50%,-48%) rotate(-6deg); } 100% { transform: translate(-50%,-50%) rotate(-9deg); } }
-@keyframes compo-8886a91a-vapeur { 0% { opacity: 0; transform: translateY(12%) rotate(9deg); } 25%,60% { opacity: .95; } 100% { opacity: 0; transform: translateY(-23%) rotate(14deg); } }
-@keyframes compo-8886a91a-cuisson { from { transform: scale(1.16); } to { transform: scale(1.22) translateX(-1%); } } }
-@media(min-width:52rem) and (prefers-reduced-motion:no-preference) { .compo-8886a91a .poele { animation-name: compo-8886a91a-saisirLarge; }
-@keyframes compo-8886a91a-saisirLarge { 0% { transform: translate(-53%,-46%) rotate(-3deg); } 62% { transform: translate(-50%,-48%) rotate(-7deg); } 100% { transform: translate(-50%,-50%) rotate(-9deg); } } }
-@media (prefers-reduced-motion: reduce) { .compo-8886a91a, .compo-8886a91a *, .compo-8886a91a *::before, .compo-8886a91a *::after { animation: none !important; transition: none !important; } }
+.compo-9153827d { position: relative; overflow: hidden; background: #F6C04D; color: #741B20; padding: 0; isolation: isolate; }
+.compo-9153827d .affiche { width: min(100%,1720px); margin: auto; padding: clamp(20px,3vw,48px) 5% clamp(28px,4vw,64px); box-sizing: border-box; }
+.compo-9153827d .entree, .compo-9153827d .sortie { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.compo-9153827d .entree { font-family: var(--corps); font-weight: 800; font-size: clamp(11px,1.05vw,17px); letter-spacing: .055em; text-transform: uppercase; color: #59191B; }
+.compo-9153827d .entree p { margin: 0; color: inherit; line-height: 1.25; }
+.compo-9153827d .entree span { height: 2px; background: currentColor; flex: 1; }
+.compo-9153827d .entree p:last-child { text-align: right; }
+.compo-9153827d .affiche h1 { margin: 0; padding: 0; max-width: none; position: relative; font-family: Impact,'Arial Black',Arial,sans-serif; font-weight: 1000; color: #741B20; line-height: .79; letter-spacing: -.075em; }
+.compo-9153827d .premier { position: relative; display: flex; align-items: center; justify-content: space-between; height: clamp(190px,43vw,650px); margin-top: clamp(24px,3.3vw,57px); }
+.compo-9153827d .lettre { display: block; font-size: min(43vw,690px); line-height: .78; position: relative; z-index: 1; transform: scaleY(1.17); transform-origin: center; font-stretch: condensed; }
+.compo-9153827d .b { margin-left: -.045em; }
+.compo-9153827d .m { margin-right: .027em; }
+.compo-9153827d .poele { display: block; position: absolute; z-index: 2; width: 46%; aspect-ratio: 1; left: 47.6%; top: 50%; transform: translate(-50%,-50%) rotate(-9deg); isolation: isolate; pointer-events: none; }
+.compo-9153827d .fonte { display: block; position: absolute; inset: 0; border-radius: 50%; overflow: hidden; background: #22231D; box-shadow: 0 0 0 clamp(3px,.55vw,9px) #26261E,0 0 0 clamp(5px,.8vw,13px) #686044,0 0 0 clamp(8px,1.1vw,18px) #20251D,0 1.7vw 1.3vw #531B1640; }
+.compo-9153827d .fonte img { display: block; width: 100%; height: 100%; max-width: none; object-fit: cover; object-position: 50% 52%; transform: scale(1.16); filter: saturate(1.12) contrast(1.08); }
+.compo-9153827d .lueur { position: absolute; inset: 0; border-radius: 50%; box-shadow: inset 0 0 0 .5vw #161C18B0,inset 0 0 3vw 1vw #130F09A6; pointer-events: none; }
+.compo-9153827d .manche { position: absolute; width: 53%; height: 11%; background: #20251D; border-radius: 10% 50px 50px 10%; left: 81%; top: 16%; transform: rotate(-31deg); transform-origin: left center; box-shadow: 0 .5vw 0 #4D432C,0 1vw 1vw #531B1638; z-index: -1; }
+.compo-9153827d .manche:after { content: ''; position: absolute; right: 6%; top: 27%; width: 13%; height: 46%; background: #F6C04D; border-radius: 50px; }
+.compo-9153827d .chaleur { position: absolute; width: 34%; left: 27%; top: -10%; z-index: 3; color: #FFF4DC; transform: rotate(9deg); filter: drop-shadow(0 2px 3px #341A1066); }
+.compo-9153827d .second { display: block; white-space: nowrap; position: relative; z-index: 3; font-size: min(19vw,315px); letter-spacing: -.065em; line-height: .86; transform: scaleX(.96); transform-origin: left; margin: -.07em 0 .13em -.035em; text-shadow: 0 -.025em #F6C04D; }
+.compo-9153827d .second>span { display: inline-block; color: #192C22; transform: rotate(8deg); margin-left: .035em; }
+.compo-9153827d .sortie { border-top: 2px solid #741B20; padding-top: clamp(17px,1.9vw,32px); position: relative; z-index: 4; }
+.compo-9153827d .sortie a { font-family: var(--corps); font-weight: 800; color: #59191B; text-decoration: none; min-height: 48px; display: inline-flex; align-items: center; justify-content: center; }
+.compo-9153827d .carte-feu { gap: clamp(12px,2vw,36px); font-size: clamp(19px,2.3vw,38px); letter-spacing: -.04em; }
+.compo-9153827d .carte-feu svg { width: clamp(32px,4.5vw,75px); transition: transform .25s; }
+.compo-9153827d .carte-feu:hover svg { transform: translateX(6px); }
+.compo-9153827d .sortie .reserve-feu { background: #192C22; color: #FFF4DC; padding: 0 1.6em; font-size: clamp(15px,1.2vw,21px); min-height: clamp(52px,4.5vw,75px); border-radius: 3px; }
+.compo-9153827d .reserve-feu:hover { background: #741B20; }
+.compo-9153827d .sortie a:focus-visible { outline: 3px solid #192C22; outline-offset: 5px; }
+@media(max-width:51.99rem) { .compo-9153827d .affiche { padding: 24px 5% 30px; }
+.compo-9153827d .entree { gap: 9px; font-size: 10px; letter-spacing: .04em; }
+.compo-9153827d .entree p:first-child { max-width: 88px; }
+.compo-9153827d .entree p:last-child { max-width: 153px; }
+.compo-9153827d .premier { height: clamp(248px,65vw,470px); margin-top: 22px; }
+.compo-9153827d .lettre { font-size: 43vw; transform: scaleY(1.55); }
+.compo-9153827d .poele { width: 54%; left: 47%; top: 48%; }
+.compo-9153827d .manche { width: 53%; height: 12%; top: 13%; left: 78%; transform: rotate(-38deg); }
+.compo-9153827d .chaleur { top: -20%; width: 44%; left: 26%; }
+.compo-9153827d .second { font-size: 19vw; line-height: .93; transform: scale(.96,1.35); margin: .015em 0 .42em -.035em; }
+.compo-9153827d .sortie { flex-direction: column; align-items: stretch; gap: 15px; padding-top: 12px; }
+.compo-9153827d .sortie .carte-feu { justify-content: space-between; font-size: clamp(24px,6vw,35px); }
+.compo-9153827d .carte-feu svg { width: 48px; }
+.compo-9153827d .sortie .reserve-feu { min-height: 55px; } }
+@media(min-width:52rem) { .compo-9153827d { min-height: calc(100svh - 120px); display: grid; align-items: center; }
+.compo-9153827d .affiche { --format: min(90vw,1450px,max(420px,calc(145svh - 370px))); width: var(--format); padding: 16px 0 20px; container-type: inline-size; }
+.compo-9153827d .entree { font-size: clamp(11px,1.45cqw,16px); }
+.compo-9153827d .premier { height: 39cqw; margin-top: 7.5cqw; }
+.compo-9153827d .lettre { font-size: 43cqw; }
+.compo-9153827d .poele { width: 40%; left: 47.6%; }
+.compo-9153827d .manche { width: 48%; top: 19%; transform: rotate(-25deg); }
+.compo-9153827d .chaleur { top: -9%; }
+.compo-9153827d .second { font-size: 20.4cqw; line-height: .87; margin: -.04em 0 .15em -.035em; }
+.compo-9153827d .sortie { padding-top: clamp(12px,1.8cqw,24px); }
+.compo-9153827d .sortie .reserve-feu { min-height: clamp(48px,5.8cqw,64px); font-size: clamp(15px,1.7cqw,19px); }
+.compo-9153827d .carte-feu { font-size: clamp(20px,3cqw,36px); }
+.compo-9153827d .carte-feu svg { width: clamp(32px,5cqw,64px); } }
+@media(prefers-reduced-motion:no-preference) { .compo-9153827d .poele { animation: compo-9153827d-saisir .92s cubic-bezier(.2,.75,.25,1) both; }
+.compo-9153827d .chaleur { animation: compo-9153827d-vapeur 3.5s ease-in-out infinite; }
+.compo-9153827d .fonte img { animation: compo-9153827d-cuisson 8s ease-in-out infinite alternate; }
+@keyframes compo-9153827d-saisir { 0% { transform: translate(-55%,-67%) rotate(-28deg); } 62% { transform: translate(-50%,-48%) rotate(-6deg); } 100% { transform: translate(-50%,-50%) rotate(-9deg); } }
+@keyframes compo-9153827d-vapeur { 0% { opacity: 0; transform: translateY(12%) rotate(9deg); } 25%,60% { opacity: .95; } 100% { opacity: 0; transform: translateY(-23%) rotate(14deg); } }
+@keyframes compo-9153827d-cuisson { from { transform: scale(1.16); } to { transform: scale(1.22) translateX(-1%); } } }
+@media(min-width:52rem) and (prefers-reduced-motion:no-preference) { .compo-9153827d .poele { animation-name: compo-9153827d-saisirLarge; }
+@keyframes compo-9153827d-saisirLarge { 0% { transform: translate(-53%,-46%) rotate(-3deg); } 62% { transform: translate(-50%,-48%) rotate(-7deg); } 100% { transform: translate(-50%,-50%) rotate(-9deg); } } }
+@media (prefers-reduced-motion: reduce) { .compo-9153827d, .compo-9153827d *, .compo-9153827d *::before, .compo-9153827d *::after { animation: none !important; transition: none !important; } }
 .compo-77a09b3d { background: #192C22; color: #FFF4DC; overflow: hidden; padding: 0; }
 .compo-77a09b3d .nappe { width: min(100%,1720px); margin: auto; display: grid; align-items: center; }
 .compo-77a09b3d .parole { position: relative; padding: 60px 6% 48px; z-index: 2; }
@@ -94,19 +94,19 @@
 .compo-77a09b3d .tablee { margin: 0; aspect-ratio: 1.08; }
 .compo-77a09b3d .fourchette { width: 15%; left: -5%; bottom: -10%; } }
 @media (prefers-reduced-motion: reduce) { .compo-77a09b3d, .compo-77a09b3d *, .compo-77a09b3d *::before, .compo-77a09b3d *::after { animation: none !important; transition: none !important; } }
-.compo-ab11754c { background: #FFF4DC; color: #741B20; padding: 0; }
-.compo-ab11754c .ticket { display: grid; align-items: end; gap: 28px; max-width: 1720px; margin: auto; padding: clamp(48px,7vw,116px) 5%; box-sizing: border-box; }
-.compo-ab11754c .ticket p { margin: 0; color: #192C22; }
-.compo-ab11754c .ticket>div:first-child p { font-weight: 800; font-size: clamp(11px,1vw,16px); letter-spacing: .09em; text-transform: uppercase; margin-bottom: 24px; }
-.compo-ab11754c .ticket h2 { font-family: var(--titre); font-size: clamp(51px,10vw,160px); font-weight: 900; line-height: .9; letter-spacing: -.07em; margin: 0; color: #741B20; }
-.compo-ab11754c .ticket h2 span { color: #192C22; }
-.compo-ab11754c .choix { display: grid; justify-items: start; gap: 23px; }
-.compo-ab11754c .choix p { font-size: clamp(18px,1.6vw,25px); max-width: 29ch; line-height: 1.4; }
-.compo-ab11754c .choix .btn { background: #741B20; color: #FFF4DC; min-height: 54px; padding: 0 1.5em; display: inline-flex; align-items: center; justify-content: center; font-weight: 800; text-decoration: none; }
-@media(min-width:52rem) { .compo-ab11754c .ticket { grid-template-columns: 1.6fr 1fr; gap: 6%; }
-.compo-ab11754c .ticket h2 { font-size: clamp(72px,8.2vw,143px); }
-.compo-ab11754c .choix { padding-bottom: 5px; } }
-@media (prefers-reduced-motion: reduce) { .compo-ab11754c, .compo-ab11754c *, .compo-ab11754c *::before, .compo-ab11754c *::after { animation: none !important; transition: none !important; } }
+.compo-238ffba2 { background: #FFF4DC; color: #741B20; padding: 0; }
+.compo-238ffba2 .ticket { display: grid; align-items: end; gap: 28px; max-width: 1720px; margin: auto; padding: clamp(48px,7vw,116px) 5%; box-sizing: border-box; }
+.compo-238ffba2 .ticket p { margin: 0; color: #192C22; }
+.compo-238ffba2 .ticket>div:first-child p { font-weight: 800; font-size: clamp(11px,1vw,16px); letter-spacing: .09em; text-transform: uppercase; margin-bottom: 24px; }
+.compo-238ffba2 .ticket h2 { font-family: var(--titre); font-size: clamp(51px,10vw,160px); font-weight: 900; line-height: .9; letter-spacing: -.07em; margin: 0; color: #741B20; }
+.compo-238ffba2 .ticket h2 span { color: #192C22; }
+.compo-238ffba2 .choix { display: grid; justify-items: start; gap: 23px; }
+.compo-238ffba2 .choix p { font-size: clamp(18px,1.6vw,25px); max-width: 29ch; line-height: 1.4; }
+.compo-238ffba2 .choix .btn { background: #741B20; color: #FFF4DC; min-height: 54px; padding: 0 1.5em; display: inline-flex; align-items: center; justify-content: center; font-weight: 800; text-decoration: none; }
+@media(min-width:52rem) { .compo-238ffba2 .ticket { grid-template-columns: 1.6fr 1fr; gap: 6%; }
+.compo-238ffba2 .ticket h2 { font-size: clamp(72px,8.2vw,143px); }
+.compo-238ffba2 .choix { padding-bottom: 5px; } }
+@media (prefers-reduced-motion: reduce) { .compo-238ffba2, .compo-238ffba2 *, .compo-238ffba2 *::before, .compo-238ffba2 *::after { animation: none !important; transition: none !important; } }
 .compo-20e7048b { background: #741B20; color: #FFF4DC; overflow: hidden; padding: 0; }
 .compo-20e7048b .toast { max-width: 1720px; margin: auto; position: relative; display: grid; align-items: center; padding: clamp(48px,6vw,110px) 5% clamp(54px,7vw,120px); box-sizing: border-box; }
 .compo-20e7048b .verre { position: relative; width: 78%; margin: 0 auto; aspect-ratio: .77; transform: rotate(-5deg); }
@@ -178,21 +178,22 @@
 <nav aria-label="Principal"><ul class="menu">
 <li><a href="index.html" aria-current="page">Accueil</a></li>
 <li><a href="carte.html">La carte</a></li>
+<li><a href="reserver.html">Réserver</a></li>
 </ul></nav>
-<div class="header-actions"><a class="btn" href="reserver.html">Réserver une table</a></div>
+<div class="header-actions"><a href="tel:+33147400856">01 47 40 08 56</a><a class="btn" href="tel:+33147400856">Appeler pour réserver</a></div>
 </div>
 </header>
 <main>
-<section class="compo compo-8886a91a" id="bom-apetite">
-<div class="affiche"><div class="entree"><p>Le Lieutades</p><span></span><p>Restaurant portugais · Gentilly</p></div><h1 aria-label="Bom apetite !"><span class="premier" aria-hidden="true"><span class="lettre b">B</span><span class="poele"><span class="manche"></span><span class="fonte"><img src="images/cuisine-en-mouvement.svg" alt="Deux morceaux de viande au romarin grésillent dans une poêle" width="1280" height="853"><span class="lueur"></span></span><svg class="chaleur" viewBox="0 0 180 100" fill="none" aria-hidden="true"><path d="M25 96C-10 63 71 44 35 4M82 89C53 55 126 33 94 2M138 94C104 66 180 47 155 15" stroke="currentColor" stroke-width="5" stroke-linecap="round"></path></svg></span><span class="lettre m">M</span></span><span class="second" aria-hidden="true">APETITE<span>!</span></span></h1><div class="sortie"><a class="carte-feu" href="carte.html"><span>La carte et les prix</span><svg viewBox="0 0 54 32" fill="none" aria-hidden="true"><path d="M1 16H51M35 1L51 16L35 31" stroke="currentColor" stroke-width="3"></path></svg></a><a class="reserve-feu" href="reserver.html">Réserver une table</a></div></div>
+<section class="compo compo-9153827d" id="bom-apetite">
+<div class="affiche"><div class="entree"><p>Le Lieutades</p><span></span><p>Restaurant portugais · Gentilly</p></div><h1 aria-label="Bom apetite !"><span class="premier" aria-hidden="true"><span class="lettre b">B</span><span class="poele"><span class="manche"></span><span class="fonte"><img src="images/cuisine-en-mouvement.svg" alt="Deux morceaux de viande au romarin grésillent dans une poêle" width="1280" height="853"><span class="lueur"></span></span><svg class="chaleur" viewBox="0 0 180 100" fill="none" aria-hidden="true"><path d="M25 96C-10 63 71 44 35 4M82 89C53 55 126 33 94 2M138 94C104 66 180 47 155 15" stroke="currentColor" stroke-width="5" stroke-linecap="round"></path></svg></span><span class="lettre m">M</span></span><span class="second" aria-hidden="true">APETITE<span>!</span></span></h1><div class="sortie"><a class="carte-feu" href="carte.html"><span>La carte et les prix</span><svg viewBox="0 0 54 32" fill="none" aria-hidden="true"><path d="M1 16H51M35 1L51 16L35 31" stroke="currentColor" stroke-width="3"></path></svg></a><a class="reserve-feu" href="tel:+33147400856">Appeler pour réserver</a></div></div>
 </section>
 
 <section class="compo compo-77a09b3d" id="a-partager">
 <div class="nappe"><div class="parole"><p class="lieu">Le Lieutades · Gentilly</p><h2>Tu me fais<br>goûter<span> ?</span></h2><p class="mot">On avait chacun choisi son plat. Et puis les fourchettes ont traversé la table.</p><a href="carte.html">Choisir son plat <span aria-hidden="true">↗</span></a></div><figure class="tablee"><img src="images/repas-du-soir.svg" alt="Trois amies rient autour d’une table éclairée aux bougies" width="1280" height="960" loading="lazy"><svg class="fourchette" viewBox="0 0 120 460" fill="currentColor" aria-hidden="true"><path d="M10 0H20L24 107Q27 115 33 107L39 0H49L52 107Q60 118 65 107L69 0H80L85 107Q91 117 95 107L100 0H110L115 122Q116 158 78 177L84 424Q86 459 60 459Q34 459 36 424L42 177Q4 158 5 122Z"></path></svg></figure></div>
 </section>
 
-<section class="compo compo-ab11754c" id="rendez-vous">
-<div class="ticket"><div><p>Restaurant portugais à Gentilly</p><h2>À combien<br>on vient<span> ?</span></h2></div><div class="choix"><p>À deux ou à plusieurs, précisez le nombre de convives au moment de votre appel.</p><a class="btn" href="reserver.html#contacter-le-restaurant">Contacter le restaurant</a></div></div>
+<section class="compo compo-238ffba2" id="rendez-vous">
+<div class="ticket"><div><p>Restaurant portugais à Gentilly</p><h2>À combien<br>on vient<span> ?</span></h2></div><div class="choix"><p>À deux ou à plusieurs, précisez le nombre de convives au moment de votre appel.</p><a class="btn" href="tel:+33147400856">Appeler pour réserver</a></div></div>
 </section>
 
 <section class="compo compo-20e7048b" id="saude">
@@ -212,12 +213,12 @@
 <div class="questions"><details><summary>Où consulter les plats et leurs prix ?</summary><p>Retrouvez <a href="carte.html">la carte du Lieutades</a> sur votre téléphone. Vous pouvez aussi consulter <a href="https://menupans.com/place/le-lieutades-019b621e3a1d73498c4fdaa5c2d0dda6">la carte publiée sur Menupans</a>.</p></details><details><summary>Comment réserver pour plusieurs personnes ?</summary><p>Appelez le restaurant en précisant le jour, l’heure souhaitée et le nombre de convives. Le restaurant pourra vous confirmer les disponibilités.</p></details><details><summary>Une allergie ou un aliment à éviter ?</summary><p>Signalez-le au restaurant avant de commander. Demandez quels ingrédients entrent dans la préparation du plat qui vous tente.</p></details></div>
 </div></section>
 
-<section class="cta"><div class="wrap"><h2>Préparer votre réservation</h2><p>Choisissez le jour et l’heure de votre repas. Seul le restaurant peut confirmer la disponibilité de votre table.</p><a class="btn" href="reserver.html#contacter-le-restaurant">Contacter Le Lieutades</a></div></section>
+<section class="cta"><div class="wrap"><h2>Préparer votre réservation</h2><p>Choisissez le jour et l’heure de votre repas. Seul le restaurant peut confirmer la disponibilité de votre table.</p><a class="btn" href="tel:+33147400856">Appeler pour réserver</a></div></section>
 </main>
 <p class="enseigne" style="--n: 12" aria-hidden="true"><span>Le Lieutades</span></p>
 <footer class="site-footer nuit"><div class="wrap">
 <p class="brand">Le Lieutades</p>
-<ul><li><a href="index.html">Accueil</a></li><li><a href="carte.html">La carte</a></li><li><a href="reserver.html">Réserver</a></li></ul><ul><li><a href="https://pixabay.com">Photos : Pixabay</a></li></ul>
+<ul><li>83 avenue Paul Vaillant Couturier, Gentilly</li><li><a href="tel:+33147400856">01 47 40 08 56</a></li></ul><ul><li><a href="index.html">Accueil</a></li><li><a href="carte.html">La carte</a></li><li><a href="reserver.html">Réserver</a></li></ul><ul><li><a href="https://pixabay.com">Photos : Pixabay</a></li></ul>
 </div></footer>
 </body>
 </html>
