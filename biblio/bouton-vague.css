@@ -1,0 +1,11 @@
+/* D'après Uiverse.io, cssbuttons-io (calm-tiger-42), licence MIT. Couleurs, taille et mouvement réduit adaptés au kit. */
+.btn { --plein: var(--accent); --creux: var(--sur-accent); position: relative; z-index: 0; overflow: hidden; }
+.cta .btn { --plein: var(--sur-accent); --creux: var(--accent); }
+.btn { transition: color 0.3s 0.1s; }
+.btn, .cta .btn { background: var(--creux); color: var(--plein); border-color: var(--plein); }
+.btn::before, .btn::after { content: ""; position: absolute; z-index: -1; left: 50%; width: 150%; height: 190%; border-radius: 50%; background: var(--plein); transform: translateX(-50%) scaleX(1.25); transition: top 0.5s cubic-bezier(0.55, 0, 0.1, 1), transform 0.5s cubic-bezier(0.55, 0, 0.1, 1); }
+.btn::before { top: 104%; opacity: 0.35; }
+.btn::after { top: 180%; transition-delay: 0.08s; }
+.btn:is(:hover, :focus-visible), .cta .btn:is(:hover, :focus-visible) { color: var(--creux); }
+.btn:is(:hover, :focus-visible)::before, .btn:is(:hover, :focus-visible)::after { top: -45%; transform: translateX(-50%) scale(0.9, 1.3); }
+@media (prefers-reduced-motion: reduce) { .btn, .btn::before, .btn::after { transition: none; } }
