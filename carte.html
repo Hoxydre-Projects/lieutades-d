@@ -11,39 +11,53 @@
 <script src="kit.js" defer></script>
 <link rel="stylesheet" href="biblio/bouton-vague.css">
 <style>
-.compo-9fa32677 { background: #203e32; color: #fffaf0; overflow: hidden; position: relative; }
-.compo-9fa32677 .menu-table { display: grid; align-items: center; max-width: 90rem; margin: auto; padding: clamp(2rem,5vw,5rem) clamp(1.25rem,6vw,6rem) 0; gap: 3.5rem; }
-.compo-9fa32677 .feuille { position: relative; z-index: 2; }
-.compo-9fa32677 .feuille h2 { font-family: var(--titre); font-size: clamp(3rem,10vw,8rem); line-height: .95; letter-spacing: -.045em; color: #fffaf0; margin: 0 0 1.4rem; max-width: 8ch; }
-.compo-9fa32677 .feuille p { font-size: 1.125rem; line-height: 1.5; max-width: 29ch; margin: 0 0 1.5rem; color: #fffaf0; }
-.compo-9fa32677 .feuille .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 3.5rem; padding: .9rem 1.4rem; background: #ffda76; color: #262419; border-radius: 2rem; font-weight: 700; text-align: center; }
-.compo-9fa32677 .suite { display: block; width: fit-content; color: #fffaf0; padding: 1.1rem 0; text-decoration: underline; text-underline-offset: .3em; }
-.compo-9fa32677 .poele { position: relative; width: 88%; max-width: 37rem; justify-self: center; isolation: isolate; }
-.compo-9fa32677 .poele figure { position: relative; aspect-ratio: 1; margin: 0; overflow: hidden; border-radius: 50%; border: clamp(.5rem,1.4vw,1.25rem) solid #191e1a; box-shadow: 0 0 0 3px #bb8c57,0 1.5rem 3rem #071a1280; }
-.compo-9fa32677 .poele img { width: 100%; height: 100%; object-fit: cover; object-position: 48% 50%; }
-.compo-9fa32677 .manche { position: absolute; z-index: -1; background: #171d19; border: 3px solid #b9915c; left: 84%; top: 65%; width: 58%; height: 14%; border-radius: 2rem; transform: rotate(32deg); transform-origin: left center; }
-.compo-9fa32677 .vapeur { position: absolute; top: -15%; left: 26%; width: 43%; color: #fff2ca; opacity: .8; }
-.compo-9fa32677 .vague { display: block; width: 100%; height: clamp(3rem,7vw,7rem); position: relative; margin-top: -1rem; }
-@media(min-width:52rem) { .compo-9fa32677 .menu-table { grid-template-columns: 1fr 1.1fr; gap: 1rem; padding-bottom: 3rem; }
-.compo-9fa32677 .poele { width: 100%; }
-.compo-9fa32677 .feuille h2 { font-size: clamp(4.5rem,8vw,8rem); } }
-@media(prefers-reduced-motion:no-preference) { .compo-9fa32677 .vapeur { animation: compo-9fa32677-chaleur 3.5s ease-in-out 2; }
-@keyframes compo-9fa32677-chaleur { 0% { transform: translateY(8px); opacity: .45; } 50% { transform: translateY(-9px); opacity: .9; } 100% { transform: translateY(0); opacity: .8; } } }
-@media (prefers-reduced-motion: reduce) { .compo-9fa32677, .compo-9fa32677 *, .compo-9fa32677 *::before, .compo-9fa32677 *::after { animation: none !important; transition: none !important; } }
-.compo-1f9270ca { background: #741B20; color: #FFF4DC; overflow: hidden; padding: 0; }
-.compo-1f9270ca .ticket { max-width: 1720px; margin: auto; min-height: clamp(380px,42vw,650px); box-sizing: border-box; padding: clamp(55px,8vw,130px) 5%; display: grid; align-content: center; grid-template-columns: 1.2fr .8fr; gap: 8%; position: relative; }
-.compo-1f9270ca .ticket:after { content: ''; position: absolute; width: clamp(220px,31vw,520px); aspect-ratio: 1; border: clamp(12px,2vw,28px) solid #F6C04D; border-radius: 50%; right: 8%; top: 50%; transform: translateY(-50%) rotate(18deg); opacity: .95; }
-.compo-1f9270ca .repere { margin: 0 0 25px; color: #F6C04D; font-size: clamp(11px,1vw,16px); font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
-.compo-1f9270ca .ticket h2 { position: relative; z-index: 1; margin: 0; font-family: var(--titre); font-size: clamp(58px,9vw,150px); line-height: .86; letter-spacing: -.07em; color: #FFF4DC; }
-.compo-1f9270ca .ticket h2 span { color: #F6C04D; }
-.compo-1f9270ca .suite { position: relative; z-index: 1; align-self: end; max-width: 30ch; }
-.compo-1f9270ca .suite p { font-size: clamp(18px,1.5vw,25px); line-height: 1.4; margin: 0 0 25px; color: #FFF4DC; }
-.compo-1f9270ca .suite .btn { display: inline-flex; align-items: center; min-height: 54px; padding: 0 1.5em; background: #F6C04D; color: #192C22; text-decoration: none; font-weight: 800; }
-@media(max-width:51.99rem) { .compo-1f9270ca .ticket { display: block; min-height: 430px; padding: 58px 5%; }
-.compo-1f9270ca .ticket h2 { font-size: clamp(57px,17vw,92px); }
-.compo-1f9270ca .suite { margin-top: 34px; }
-.compo-1f9270ca .ticket:after { width: 180px; right: -42px; top: 36%; opacity: .75; } }
-@media (prefers-reduced-motion: reduce) { .compo-1f9270ca, .compo-1f9270ca *, .compo-1f9270ca *::before, .compo-1f9270ca *::after { animation: none !important; transition: none !important; } }
+.compo-7e4fbbe2 { background: #203e32; color: #fffaf0; overflow: hidden; position: relative; padding: 0; }
+.compo-7e4fbbe2 .menu-table { display: grid; align-items: center; max-width: 80rem; margin: auto; padding: 1.65rem 6% .5rem; gap: 1.8rem; box-sizing: border-box; }
+.compo-7e4fbbe2 .feuille { position: relative; z-index: 2; }
+.compo-7e4fbbe2 .feuille h2 { font-family: var(--titre); font-size: clamp(2.6rem,10vw,5.5rem); line-height: .98; letter-spacing: -.045em; color: #fffaf0; margin: 0 0 1rem; }
+.compo-7e4fbbe2 .feuille .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 3.2rem; box-sizing: border-box; padding: .8rem 1.4rem; background: #ffda76; color: #262419; border-radius: 2rem; font-weight: 700; text-align: center; }
+.compo-7e4fbbe2 .suite { display: block; width: fit-content; color: #fffaf0; padding: .9rem 0; text-decoration: underline; text-underline-offset: .3em; }
+.compo-7e4fbbe2 .poele { position: relative; width: 47%; max-width: 15rem; justify-self: center; isolation: isolate; margin-right: 12%; }
+.compo-7e4fbbe2 .poele figure { position: relative; aspect-ratio: 1; margin: 0; overflow: hidden; border-radius: 50%; border: clamp(.4rem,1vw,.85rem) solid #191e1a; box-shadow: 0 0 0 3px #bb8c57,0 .8rem 2rem #071a1280; }
+.compo-7e4fbbe2 .poele img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 48% 50%; }
+.compo-7e4fbbe2 .manche { position: absolute; z-index: -1; background: #171d19; border: 3px solid #b9915c; left: 84%; top: 65%; width: 49%; height: 13%; border-radius: 2rem; transform: rotate(27deg); transform-origin: left center; }
+.compo-7e4fbbe2 .vapeur { position: absolute; top: -15%; left: 26%; width: 43%; color: #fff2ca; opacity: .8; }
+.compo-7e4fbbe2 .vague { display: block; width: 100%; height: clamp(1.6rem,3vw,3.4rem); position: relative; margin-top: .4rem; }
+@media(min-width:52rem) { .compo-7e4fbbe2 .menu-table { grid-template-columns: 1.2fr .8fr; gap: 2rem; padding: 3rem 6% .6rem; }
+.compo-7e4fbbe2 .poele { width: 68%; max-width: 19rem; }
+.compo-7e4fbbe2 .feuille h2 { font-size: clamp(3.6rem,6vw,6rem); } }
+@media(prefers-reduced-motion:no-preference) { .compo-7e4fbbe2 .vapeur { animation: compo-7e4fbbe2-chaleur 3.5s ease-in-out infinite; }
+.compo-7e4fbbe2 .poele { animation: compo-7e4fbbe2-poserPoele .85s cubic-bezier(.2,.75,.25,1) both; }
+@keyframes compo-7e4fbbe2-chaleur { 0% { transform: translateY(8px); opacity: .45; } 50% { transform: translateY(-9px); opacity: .9; } 100% { transform: translateY(0); opacity: .8; } }
+@keyframes compo-7e4fbbe2-poserPoele { from { transform: translateY(-8%) rotate(-9deg); } to { transform: translateY(0) rotate(0); } } }
+@media (prefers-reduced-motion: reduce) { .compo-7e4fbbe2, .compo-7e4fbbe2 *, .compo-7e4fbbe2 *::before, .compo-7e4fbbe2 *::after { animation: none !important; transition: none !important; } }
+.compo-104b85ce { background: #FFF4DC; color: #192C22; padding: 0; scroll-margin-top: 8rem; }
+.compo-104b85ce .carte { box-sizing: border-box; max-width: 80rem; margin: auto; padding: clamp(36px,5vw,78px) 6%; }
+.compo-104b85ce .carte h2 { font-family: var(--titre); font-size: clamp(40px,6vw,94px); font-weight: 900; letter-spacing: -.055em; line-height: 1; color: #741B20; margin: 0 0 22px; }
+.compo-104b85ce .carte p { max-width: 52ch; font-size: clamp(17px,1.5vw,22px); line-height: 1.5; color: #192C22; margin: 0 0 20px; }
+.compo-104b85ce .carte a { display: inline-flex; align-items: center; min-height: 50px; padding: 0 1.25rem; background: #192C22; color: #FFF4DC; font-weight: 800; text-decoration: none; border-radius: 3px; }
+.compo-104b85ce .carte a:hover { background: #741B20; }
+.compo-104b85ce .carte a:focus-visible { outline: 3px solid #741B20; outline-offset: 5px; }
+.compo-104b85ce .carte .allergie { margin: 25px 0 0; font-size: clamp(16px,1.25vw,19px); max-width: 58ch; }
+@media (prefers-reduced-motion: reduce) { .compo-104b85ce, .compo-104b85ce *, .compo-104b85ce *::before, .compo-104b85ce *::after { animation: none !important; transition: none !important; } }
+.compo-ec0f99e3 { background: #741B20; color: #FFF4DC; overflow: hidden; padding: 0; }
+.compo-ec0f99e3 .ticket { max-width: 1720px; margin: auto; box-sizing: border-box; padding: clamp(50px,7vw,112px) 6%; display: grid; align-items: center; gap: 38px; }
+.compo-ec0f99e3 .contenu { min-width: 0; }
+.compo-ec0f99e3 .repere { margin: 0 0 22px; color: #F6C04D; font-size: clamp(11px,1vw,16px); font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+.compo-ec0f99e3 .ticket h2 { margin: 0; font-family: var(--titre); font-size: clamp(45px,14vw,94px); line-height: .96; letter-spacing: -.065em; color: #FFF4DC; }
+.compo-ec0f99e3 .ticket h2 span { color: #F6C04D; white-space: nowrap; }
+.compo-ec0f99e3 .suite { display: grid; justify-items: start; gap: 22px; margin-top: 25px; max-width: 36ch; }
+.compo-ec0f99e3 .suite p { font-size: clamp(18px,1.5vw,24px); line-height: 1.45; margin: 0; color: #FFF4DC; }
+.compo-ec0f99e3 .suite .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 54px; box-sizing: border-box; max-width: 100%; padding: .8rem 1.35em; background: #F6C04D; color: #192C22; text-decoration: none; font-weight: 800; text-align: center; }
+.compo-ec0f99e3 .cercle { display: block; box-sizing: border-box; width: min(44vw,175px); aspect-ratio: 1; border: clamp(12px,2vw,28px) solid #F6C04D; border-radius: 50%; justify-self: center; }
+.compo-ec0f99e3 .suite .btn:focus-visible { outline: 3px solid #FFF4DC; outline-offset: 5px; }
+@media(min-width:52rem) { .compo-ec0f99e3 .ticket { grid-template-columns: minmax(0,1.3fr) minmax(0,1fr); gap: 8%; }
+.compo-ec0f99e3 .ticket h2 { font-size: clamp(60px,8.2vw,140px); }
+.compo-ec0f99e3 .cercle { width: min(100%,460px); } }
+@media(prefers-reduced-motion:no-preference) { @supports(animation-timeline:view()) { .compo-ec0f99e3 .cercle { animation: compo-ec0f99e3-poserAssiette linear both; animation-timeline: view(); animation-range: entry 0% cover 37%; }
+@keyframes compo-ec0f99e3-poserAssiette { from { transform: translateY(12%) scale(.85); } to { transform: translateY(0) scale(1); } } } }
+@media (prefers-reduced-motion: reduce) { .compo-ec0f99e3, .compo-ec0f99e3 *, .compo-ec0f99e3 *::before, .compo-ec0f99e3 *::after { animation: none !important; transition: none !important; } }
+@supports not (animation-timeline: view()) { .compo-ec0f99e3, .compo-ec0f99e3 *, .compo-ec0f99e3 *::before, .compo-ec0f99e3 *::after { animation: none !important; transition: none !important; } }
 </style>
 </head>
 <body>
@@ -59,14 +73,18 @@
 </div>
 </header>
 <main>
-<section class="page-head"><div class="wrap"><h1>La carte du Lieutades</h1><p class="lede">Retrouvez les plats et leurs prix sur Menupans.</p></div></section>
+<section class="page-head"><div class="wrap"><h1>La carte du Lieutades</h1><p class="lede">Restaurant portugais à Gentilly.</p></div></section>
 
-<section class="compo compo-9fa32677" id="carte-du-restaurant">
-<div class="menu-table"><div class="feuille"><h2>Bom apetite !</h2><p>La carte du restaurant s’ouvre sur Menupans.</p><a class="btn" href="https://menupans.com/place/le-lieutades-019b621e3a1d73498c4fdaa5c2d0dda6">Voir les plats et les prix</a><a class="suite" href="reserver.html">Préparer ma réservation</a></div><div class="poele"><div class="manche" aria-hidden="true"></div><figure><img src="images/cuisine-en-mouvement.svg" alt="Deux morceaux de viande grésillent dans une poêle avec du romarin" width="1280" height="853" loading="lazy"></figure><svg class="vapeur" viewBox="0 0 180 100" fill="none" aria-hidden="true"><path d="M38 95C5 62 65 48 31 7M94 93C57 59 121 40 84 3M148 96C118 65 174 44 142 17" stroke="currentColor" stroke-width="5" stroke-linecap="round"></path></svg></div></div><svg class="vague" viewBox="0 0 1440 95" preserveAspectRatio="none" aria-hidden="true"><path d="M0 45Q180 0 360 45T720 45T1080 45T1440 45V95H0Z" fill="#742437"></path></svg>
+<section class="compo compo-7e4fbbe2" id="carte-du-restaurant">
+<div class="menu-table"><div class="feuille"><h2>Bom apetite !</h2><a class="btn" href="carte.html#plats-et-prix">Consulter la carte</a><a class="suite" href="reserver.html">Préparer ma réservation</a></div><div class="poele"><div class="manche" aria-hidden="true"></div><figure><img src="images/cuisine-en-mouvement.svg" alt="Deux morceaux de viande grésillent dans une poêle avec du romarin" width="1280" height="853" loading="lazy"></figure><svg class="vapeur" viewBox="0 0 180 100" fill="none" aria-hidden="true"><path d="M38 95C5 62 65 48 31 7M94 93C57 59 121 40 84 3M148 96C118 65 174 44 142 17" stroke="currentColor" stroke-width="5" stroke-linecap="round"></path></svg></div></div><svg class="vague" viewBox="0 0 1440 95" preserveAspectRatio="none" aria-hidden="true"><path d="M0 45Q180 0 360 45T720 45T1080 45T1440 45V95H0Z" fill="#FFF4DC"></path></svg>
 </section>
 
-<section class="compo compo-1f9270ca" id="preparer-la-table">
-<div class="ticket"><p class="repere">Après la carte</p><h2>Préparer<br>la table<span> ?</span></h2><div class="suite"><p>Choisissez le jour, l’heure et le nombre de convives avant de contacter Le Lieutades.</p><a class="btn" href="reserver.html">Voir comment réserver</a></div></div>
+<section class="compo compo-104b85ce" id="plats-et-prix">
+<div class="carte"><h2>Les plats et les prix</h2><p>Les plats et leurs tarifs ne sont pas encore vérifiés dans cette maquette. Consultez la carte publiée sur Menupans avant de faire votre choix.</p><a href="https://menupans.com/place/le-lieutades-019b621e3a1d73498c4fdaa5c2d0dda6">Voir la carte sur Menupans</a><p class="allergie">En cas d’allergie, demandez au restaurant quels ingrédients entrent dans la préparation du plat qui vous intéresse.</p></div>
+</section>
+
+<section class="compo compo-ec0f99e3" id="preparer-la-table">
+<div class="ticket"><div class="contenu"><p class="repere">Après la carte</p><h2>Préparer<br>la table<span> ?</span></h2><div class="suite"><p>Choisissez le jour, l’heure et le nombre de convives avant de contacter Le Lieutades.</p><a class="btn" href="reserver.html#contacter-le-restaurant">Contacter le restaurant</a></div></div><div class="cercle" aria-hidden="true"></div></div>
 </section>
 </main>
 <footer class="site-footer nuit"><div class="wrap">
